@@ -1,6 +1,6 @@
 <!-- <h1-author-title-year> -->
 
-# TODO_BOOK_AUTHOR_NAME_YEAR
+# Paul Kingsnorth - Dunkle Ökologie (2025)
 
 <!-- </h1-author-title-year> -->
 
@@ -8,7 +8,7 @@
 
 <!-- <cover-image> -->
 
-![TODO_BOOK_AUTHOR_NAME_YEAR](TODO_BOOK_COVER_IMAGE_PATH)
+![Paul Kingsnorth - Dunkle Ökologie (2025)](OEBPS/images/057.avif)
 
 <!-- </cover-image> -->
 
@@ -16,7 +16,7 @@
 
 <!-- <store-url> -->
 
-TODO_BOOK_STORE_URL
+https://www.amazon.de/dp/375184029X
 
 <!-- </store-url> -->
 
@@ -26,7 +26,41 @@ TODO_BOOK_STORE_URL
 
 <!-- <description> -->
 
-TODO_BOOK_STORE_DESCRIPTION
+Dunkle Ökologie
+
+Als Paul Kingsnorth das erste Mal die Schriften von Ted Kaczynski liest – dem sogenannten Unabomber,
+der zwischen 1978 und 1995 die USA mit einer Serie von Briefbombenattentaten in Atem hielt –,
+ist er schockiert:
+weil er sich in seiner Verzweiflung über die Zerstörung unserer Umwelt in dem Terroristen wiedererkennt.
+
+Bei ihm selbst hat die Trauer und die Wut darüber,
+wie das techno-industrielle System nicht nur natürliche,
+sondern auch kulturelle Weltzusammenhänge auslöscht,
+eine Depression ausgelöst.
+
+Doch anders als der ehemalige Mathematiker Kaczynski
+greift Kingsnorth nicht zum Sprengsatz, sondern zur Sense,
+die ihm in diesem Essay als Metapher für eine angemessene und verwurzelte Technologie dient.
+
+So entwickelt er tastend einen Kodex des Lebens in einer nachnatürlichen Welt,
+der es ihm erlaubt, der eigenen Verzweiflung mit Struktur zu begegnen.
+
+Dunkle Ökologie ist ein aufrührerisch radikaler,
+ein schmerzhaft ehrlicher Essay von einem,
+der die unwiderrufliche Entfremdung zwischen Mensch und Natur,
+die Kluft zwischen Vergangenheit und Gegenwart,
+die Spaltung zwischen Vernunft und Instinkt nicht mehr aufzulösen sucht.
+
+- Autor: Paul Kingsnorth
+- Übersetzer: Kevin Vennemann
+- Verlag: Matthes & Seitz Berlin
+- Veröffentlicht: 2025-08-28
+- Auflage: 1
+- Sprache: Deutsch
+- Seiten: 54
+- ISBN-10: 375184029X
+- ISBN-13: 9783751840293
+- Goodreads: [233234984](https://www.goodreads.com/book/show/233234984)
 
 <!-- </description> -->
 
@@ -52,11 +86,13 @@ TODO_BOOK_TORRENT_MAGNET_LINK
 
 <!-- <mirrors-list> -->
 
-- https://github.com/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://gg6zxtreajiijztyy5g6bt5o6l3qu32nrg7eulyemlhxwwl6enk6ghad.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://git.dkforestseeaaq2dqz2uflmlsybvnq2irzn4ygyvu53oazyorednviid.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://it7otdanqu7ktntxzm427cba6i53w6wlanlh23v5i3siqmos47pzhvyd.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://gdatura24gtdy23lxd7ht3xzx6mi7mdlkabpvuefhrjn4t5jduviw5ad.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
+- https://github.com/milahu/paul-kingsnorth-dunkle-oekologie-2025
+- https://codeberg.org/milahu/paul-kingsnorth-dunkle-oekologie-2025
+- https://git.disroot.org/milahu/paul-kingsnorth-dunkle-oekologie-2025
+- http://gg6zxtreajiijztyy5g6bt5o6l3qu32nrg7eulyemlhxwwl6enk6ghad.onion/milahu/paul-kingsnorth-dunkle-oekologie-2025
+- http://git.dkforestseeaaq2dqz2uflmlsybvnq2irzn4ygyvu53oazyorednviid.onion/milahu/paul-kingsnorth-dunkle-oekologie-2025
+- http://it7otdanqu7ktntxzm427cba6i53w6wlanlh23v5i3siqmos47pzhvyd.onion/milahu/paul-kingsnorth-dunkle-oekologie-2025
+- http://gdatura24gtdy23lxd7ht3xzx6mi7mdlkabpvuefhrjn4t5jduviw5ad.onion/milahu/paul-kingsnorth-dunkle-oekologie-2025
 
 <!-- </mirrors-list> -->
 
